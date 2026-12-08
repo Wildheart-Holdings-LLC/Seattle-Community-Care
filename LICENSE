@@ -1,3 +1,36 @@
+This repository is dual-licensed:
+
+Code: the markup, styles and scripts in the HTML files are licensed under the MIT License.
+Content: the written text, figures, tables and data in every file are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). This includes the text inside the HTML files, the slides, the PDFs and the spreadsheets.
+
+You may reuse, adapt and redistribute the content with attribution. See the license files for the full terms.
+
+Third-party material
+
+The following material is not covered by the licenses above and remains under its owners' terms:
+
+Sources quoted or cited in the materials, including public data from the City of Seattle, King County, KCRHA and other organizations
+Icons in the slide deck from Font Awesome Free, licensed under CC BY 4.0
+Icons in the flyer from Lucide, licensed under the ISC License
+The Public Sans and Source Serif 4 fonts (SIL Open Font License), which load from Google Fonts and are not included in this repository
+
+Neither license grants trademark or patent rights. The names Seattle Community Care Proposal, Look Up 211, VFA/VVFA and Wildheart Holdings may not be used to suggest endorsement.
+
+Attribution
+
+If you reuse or adapt any of the content, please credit:
+
+Seattle Community Care Proposal
+Stephen Peterson / Wildheart Holdings LLC
+Licensed under CC BY 4.0
+
+Please indicate any changes you made.
+
+Contact
+
+For questions about the proposal or this repository, open an issue or contact the author at steve@wildheartholdingsllc.com.
+
+
 MIT License
 
 Copyright (c) 2026 Wildheart Holdings LLC
