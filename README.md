@@ -16,10 +16,10 @@ The proposal is written for Seattle first and designed so that Washington State 
 | --- | --- |
 | `Seattle_Community_Care_Proposal.html` | Full proposal, with built-in calculators and numbered sources |
 | `Seattle_Community_Care_Self-Support_Calculator.html` | One-page calculator comparing the self-supporting path, the standard settings and a high-cost case with Seattle's spending without the program, over 5, 10, 20 and 30 years |
-| `Seattle-Community-Care-Proposal.pptx` | 33-slide presentation with speaker notes |
+| `Seattle-Community-Care-Proposal_2.pptx` | 33-slide presentation with speaker notes |
 | `Seattle_Community_Care_Outline.pdf` | Short outline of the plan and the materials |
 | `Seattle_Community_Care_Flyer.pdf` | One-page summary with key figures |
-| `Work_Live_Save_Concept_Brief.pdf` | Employment track: wages, savings, career ladder and the link to program revenue |
+| `Work_Live_Save_Concept_Brief_2.pdf` | Employment track: wages, savings, career ladder and the link to program revenue |
 | `Vertical_Farms_White_Paper.pdf` | Proposed VFA/VVFA produce add-on and its cost to the City |
 | `Seattle_Community_Care_30-Year_Operating_Plan.xlsx` | Year-by-year 20- and 30-year operating plans, net public return and assumptions |
 | `Seattle_and_King_County_Homelessness_Programs_Funding_and_Cost_per_Outcome.xlsx` | Current Seattle and King County programs: funding, cost per outcome and differences from the proposal |
